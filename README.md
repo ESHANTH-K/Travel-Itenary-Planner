@@ -52,7 +52,7 @@ Travel-Itinerary-Planner/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Kutala ESHANTH/travel-itinerary-planner.git
+git clone https://github.com/ESHANTH-K/travel-itinerary-planner.git
 ```
 
 ### 2. Navigate to the project folder
